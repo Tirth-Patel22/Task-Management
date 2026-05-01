@@ -42,7 +42,8 @@ This project is a Task Management REST API built with **Node.js + Express + Mong
 �   +-- routes
 �       +-- taskRoutes.js
 +-- server.js
-+-- .env.example
++-- test-all-operations.js
++-- .env
 +-- package.json
 ```
 
