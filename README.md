@@ -54,7 +54,7 @@ This project is a Task Management REST API built with **Node.js + Express + Mong
    ```bash
    npm install
    ```
-3. Copy `.env.example` to `.env` and update values if needed:
+3. Update '.env' if needed:
    ```env
    PORT=3000
    MONGODB_URI=mongodb://127.0.0.1:27017/task-management
